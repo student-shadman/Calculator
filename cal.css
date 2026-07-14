@@ -1,0 +1,196 @@
+body {
+  background: linear-gradient(135deg, #d4d4d4, #f1f1f1);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: background 0.5s;
+}
+
+body.dark-mode {
+  background: linear-gradient(135deg, #444, #222);
+}
+
+.calculator-container {
+  background: #ececec;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  padding: 20px;
+  width: 360px;
+  transition: background 0.5s;
+}
+
+body.dark-mode .calculator-container {
+  background: #333;
+}
+
+.display {
+  width: 100%;
+  height: 60px;
+  background: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 24px;
+  text-align: right;
+  padding: 10px;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+  margin-bottom: 10px;
+}
+
+body.dark-mode .display {
+  background: #555;
+  color: #fff;
+}
+
+.history {
+  background: #f7f7f7;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+  max-height: 100px;
+  overflow-y: auto;
+}
+
+body.dark-mode .history {
+  background: #444;
+}
+
+.history h4 {
+  margin: 0 0 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+body.dark-mode .history h4 {
+  color: #ccc;
+}
+
+#historyList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  color: #444;
+}
+
+body.dark-mode #historyList {
+  color: #ddd;
+}
+
+#historyList li {
+  padding: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#historyList li:hover {
+  background: #ddd;
+  border-radius: 4px;
+}
+
+body.dark-mode #historyList li:hover {
+  background: #555;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  flex: 1 0 21%;
+  height: 50px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(to bottom, #e0e0e0, #c0c0c0);
+  box-shadow: 0 4px #999;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-weight: bold;
+}
+
+.btn:active {
+  box-shadow: 0 2px #666;
+  transform: translateY(2px);
+}
+
+body.dark-mode .btn {
+  background: linear-gradient(to bottom, #666, #444);
+  color: #fff;
+  box-shadow: 0 4px #222;
+}
+
+.operator {
+  background: linear-gradient(to bottom, #a0a0a0, #808080);
+  color: #fff;
+}
+
+body.dark-mode .operator {
+  background: linear-gradient(to bottom, #888, #666);
+}
+
+.equal {
+  background: linear-gradient(to bottom, #6e6e6e, #5a5a5a);
+  color: white;
+  flex: 1 0 100%;
+}
+
+body.dark-mode .equal {
+  background: linear-gradient(to bottom, #4a4a4a, #2a2a2a);
+}
+
+.hidden {
+  display: none;
+}
+
+.mode-toggle {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.mode-toggle button {
+  background: #bcbcbc;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 5px;
+  box-shadow: 0 2px #999;
+  transition: all 0.2s;
+}
+
+body.dark-mode .mode-toggle button {
+  background: #666;
+  color: #fff;
+  box-shadow: 0 2px #333;
+}
+
+.memory-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.memory {
+  flex: 1 0 22%;
+  background: linear-gradient(to bottom, #d4d4d4, #b0b0b0);
+}
+
+body.dark-mode .memory {
+  background: linear-gradient(to bottom, #777, #555);
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .calculator-container {
+    width: 95%;
+  }
+}
